@@ -1,26 +1,109 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Colors */
+  --color-surface-container-highest: #e2e3d9;
+  --color-on-primary-container: #4b544b;
+  --color-on-error: #fff7f6;
+  --color-primary-dim: #4b554c;
+  --color-on-surface-variant: #5e6058;
+  --color-on-background: #31332c;
+  --color-secondary-fixed-dim: #c9d9c1;
+  --color-surface-bright: #fbf9f4;
+  --color-secondary-fixed: #d7e7ce;
+  --color-inverse-on-surface: #9e9d99;
+  --color-on-secondary-fixed: #354331;
+  --color-primary-fixed-dim: #cdd7cc;
+  --color-surface: #fbf9f4;
+  --color-surface-container-high: #e8e9e0;
+  --color-on-primary: #f1faee;
+  --color-tertiary-fixed-dim: #f0d3d3;
+  --color-error-container: #fe8b70;
+  --color-secondary-container: #d7e7ce;
+  --color-error: #9e422c;
+  --color-tertiary-container: #ffe1e1;
+  --color-on-tertiary: #fff7f6;
+  --color-surface-container-low: #f5f4ed;
+  --color-on-tertiary-container: #655050;
+  --color-on-secondary-container: #475642;
+  --color-primary-container: #dbe5d9;
+  --color-on-primary-fixed-variant: #545e55;
+  --color-on-surface: #31332c;
+  --color-on-error-container: #742410;
+  --color-on-primary-fixed: #384239;
+  --color-surface-tint: #576158;
+  --color-inverse-surface: #0e0e0c;
+  --color-secondary: #54634f;
+  --color-outline: #797c73;
+  --color-secondary-dim: #485744;
+  --color-primary: #576158;
+  --color-surface-variant: #e2e3d9;
+  --color-on-secondary: #edfee4;
+  --color-inverse-primary: #ecf6ea;
+  --color-on-secondary-fixed-variant: #51604c;
+  --color-surface-container: #efeee6;
+  --color-tertiary: #6f5a5a;
+  --color-on-tertiary-fixed-variant: #6f5a5a;
+  --color-on-tertiary-fixed: #513e3e;
+  --color-tertiary-dim: #634e4e;
+  --color-surface-container-lowest: #ffffff;
+  --color-tertiary-fixed: #ffe1e1;
+  --color-outline-variant: #b1b3a9;
+  --color-error-dim: #5c1202;
+  --color-background: #fbf9f4;
+  --color-surface-dim: #d9dbcf;
+  --color-primary-fixed: #dbe5d9;
+
+  /* Brand accent — dorado honey de la carta */
+  --color-gold: #c4a44a;
+  --color-gold-dim: #a88a38;
+  --color-gold-container: #f5edcf;
+
+  /* Font families */
+  --font-headline: var(--font-playfair), 'Playfair Display', serif;
+  --font-body: var(--font-inter), 'Inter', sans-serif;
+  --font-label: var(--font-inter), 'Inter', sans-serif;
+  --font-script: var(--font-dancing), 'Dancing Script', cursive;
+
+  /* Border radius */
+  --radius: 1rem;
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+  --radius-full: 9999px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), 'Inter', sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+}
+
+::selection {
+  background-color: var(--color-primary-container);
+  color: var(--color-on-primary-container);
+}
+
+.font-headline {
+  font-family: var(--font-playfair), 'Playfair Display', serif;
+}
+
+.font-script {
+  font-family: var(--font-dancing), 'Dancing Script', cursive;
+}
+
+.kai-gradient {
+  background: linear-gradient(135deg, #576158 0%, #4b554c 100%);
+}
+
+.glass-nav {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
